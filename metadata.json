@@ -1,0 +1,6 @@
+{
+  "name": "RecallLab — Arcade Mechanics & Student Retention Capstone",
+  "description": "Experimental study and review platform investigating the impact of arcade web interface mechanics on student engagement and short-term retention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
